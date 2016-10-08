@@ -1,0 +1,3 @@
+#IchigoJamでIchigMsgを利用する
+
+##
