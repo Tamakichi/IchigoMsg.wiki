@@ -47,10 +47,6 @@ IchigoMsg利用時の向きに応じて、文字向きを@rotateコマンドで�
 :--:|:--:|:--:|:--:
 <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/rotate0.jpg" width="150">|<img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/rotate1.jpg" width="150">|<img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/rotate2.jpg" width="150">|<img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/rotate3.jpg" width="150">  
 
-メッセージ文に埋め込んで利用出来る{r向き} は@rotateコマンドと同等の機能を持ちます。  
+※@rotateの引数はドットマトリックスLEDの型番記入面が起点となります。   
+※メッセージ文に埋め込んで利用出来る{r向き} は@rotateコマンドと同等の機能を持ちます。  
 
-
-
-
-
-   
