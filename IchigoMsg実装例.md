@@ -1,8 +1,8 @@
 #IchigoMsgの実装
 ## Arduino pro mini(Atmega328 16MHz 5V)を使った実装例
-  <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/parts.jpg" width="250">
-  <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/module_1.JPG" width="250">
-  <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/ichigoMdg_1.jpg" width="250">  
+  <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/parts.jpg" width="200">
+  <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/module_1.JPG" width="200">
+  <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/ichigoMdg_1.jpg" width="200">  
 
 ### 部品
 - Arduino Pro mini (Atmega328 16MHz 5V) クローン製品 1個   
