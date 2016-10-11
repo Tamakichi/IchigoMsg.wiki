@@ -7,7 +7,7 @@ IchigoMsgの利用に関する情報を掲載します。
 * [1.IchigoMsg実装例](https://github.com/Tamakichi/IchigoMsg/wiki/1.IchigoMsg%E5%AE%9F%E8%A3%85%E4%BE%8B)  
 * [2.IchigoJamから利用する](https://github.com/Tamakichi/IchigoMsg/wiki/2.IchigoJam%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B)  
 * [3. コマンド詳細](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#3-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0)  
-   * [ 3.1. メッセージ登録 （@setmsg メッセージ番号, メッセージ）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#1-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%99%BB%E9%8C%B2-setmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87)  
+ * [ 3.1. メッセージ登録 （@setmsg メッセージ番号, メッセージ）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#1-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%99%BB%E9%8C%B2-setmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87)  
   * [3.2. メッセージ追記 （@setmsga メッセージ番号, メッセージ文）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#2-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%BF%BD%E8%A8%98%E7%99%BB%E9%8C%B2-setmsga-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87) 
   * [3.3. メッセージ確認 （@getmsg [メッセージ番号]）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#3-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%A2%BA%E8%AA%8D-getmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)  
   * [3.4. メッセージ削除 （@delmsg メッセージ番号）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#4-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%89%8A%E9%99%A4-delmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)  
@@ -24,13 +24,13 @@ IchigoMsgの利用に関する情報を掲載します。
  * [3.15. スクロール動作の設定（@scrl +|-|動作, 速度）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#315-%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E5%8B%95%E4%BD%9C%E3%81%AE%E8%A8%AD%E5%AE%9Ascrl--%E5%8B%95%E4%BD%9C-%E9%80%9F%E5%BA%A6)    
  * [3.16. メッセージ間ウエイト設定（@mwait 間隔）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#316-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E9%96%93%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%88%E8%A8%AD%E5%AE%9Amwait-%E9%96%93%E9%9A%94)    
  * [3.17. 文字間ウェイト設定（@cwait 間隔）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#317-%E6%96%87%E5%AD%97%E9%96%93%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E8%A8%AD%E5%AE%9Acwait-%E9%96%93%E9%9A%94)    
-  18. 文字の回転補正 @rotate + |- | 向き  
-  19. 文字コード系設定 @setcode コード系  
-  20. 実行結果出力設定 @setout モード  
-  21. 起動時ロゴ表示設定 @logo [モード]  
-  22. 設定値保存	@save  	
-  23. 設定値読込	@load  	
-  24. デフォルト値読込 @default  
-  25. EEPROM初期化 @clsrom  
+ * [3.18. 文字の回転補正（@rotate + |- | 向き隔）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#318-%E6%96%87%E5%AD%97%E3%81%AE%E5%9B%9E%E8%BB%A2%E8%A3%9C%E6%AD%A3rotate-----%E5%90%91%E3%81%8D)    
+ * [3.19. 文字コード系設定（@setcode コード系）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#319-%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E8%A8%AD%E5%AE%9Asetcode-%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB)    
+ * [3.20. 実行結果出力設定（@setout モード）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#320-%E5%AE%9F%E8%A1%8C%E7%B5%90%E6%9E%9C%E5%87%BA%E5%8A%9B%E8%A8%AD%E5%AE%9Asetout-%E3%83%A2%E3%83%BC%E3%83%89)    
+ * [3.21. 起動時ロゴ表示設定（@logo [モード]）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#321-%E8%B5%B7%E5%8B%95%E6%99%82%E3%83%AD%E3%82%B4%E8%A1%A8%E7%A4%BA%E8%A8%AD%E5%AE%9Alogo-%E3%83%A2%E3%83%BC%E3%83%89)    
+ * [3.22. 設定値保存（@save）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#322-%E8%A8%AD%E5%AE%9A%E5%80%A4%E4%BF%9D%E5%AD%98save)    	
+ * [3.23. 設定値読込（@load）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#323-%E8%A8%AD%E5%AE%9A%E5%80%A4%E8%AA%AD%E8%BE%BCload)    	
+ * [3.24. デフォルト値読込（@default）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#324-%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E5%80%A4%E8%AA%AD%E8%BE%BCdefault)    
+ * [3.25. EEPROM初期化（@clsrom）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#325-eeprom%E5%88%9D%E6%9C%9F%E5%8C%96clsrom)    
 
 * 埋め込みコマンド詳細  
