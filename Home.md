@@ -19,11 +19,11 @@ IchigoMsgの利用に関する情報を掲載します。
  * [3.10. フォントの登録（@setfont フォント番号, フォント定義）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#310-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%81%AE%E7%99%BB%E9%8C%B2setfont-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E7%95%AA%E5%8F%B7-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E5%AE%9A%E7%BE%A9)  
  * [3.11. フォントの確認（@getfont [フォント番号]） ](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#311-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%81%AE%E7%A2%BA%E8%AA%8Dgetfont-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E7%95%AA%E5%8F%B7)   
  * [3.12. フォントデータ直接表示（@out フォント定義）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#312-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%83%87%E3%83%BC%E3%82%BF%E7%9B%B4%E6%8E%A5%E8%A1%A8%E7%A4%BA-out-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E5%AE%9A%E7%BE%A9)    
-  13. 変数値設定	@setvalue 変数番号, 設定値  
-  14. 変数の値確認 @getvalue [変数番号]  
-  15. スクロール動作の設定 @scrl +|-|動作, 速度  
-  16. メッセージ間ウエイト設定 @mwait 間隔  
-  17. 文字間ウェイト設定	@cwait 間隔  
+ * [3.13. 変数値設定（@setvalue 変数番号, 設定値）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#313-%E5%A4%89%E6%95%B0%E5%80%A4%E8%A8%AD%E5%AE%9Asetvalue-%E5%A4%89%E6%95%B0%E7%95%AA%E5%8F%B7-%E8%A8%AD%E5%AE%9A%E5%80%A4)    
+ * [3.14. 変数の値確認（@getvalue [変数番号]）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#314-%E5%A4%89%E6%95%B0%E3%81%AE%E5%80%A4%E7%A2%BA%E8%AA%8D-getvalue-%E5%A4%89%E6%95%B0%E7%95%AA%E5%8F%B7)    
+ * [3.15. スクロール動作の設定（@scrl +|-|動作, 速度）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#315-%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E5%8B%95%E4%BD%9C%E3%81%AE%E8%A8%AD%E5%AE%9Ascrl--%E5%8B%95%E4%BD%9C-%E9%80%9F%E5%BA%A6)    
+ * [3.16. メッセージ間ウエイト設定（@mwait 間隔）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#316-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E9%96%93%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%88%E8%A8%AD%E5%AE%9Amwait-%E9%96%93%E9%9A%94)    
+ * [3.17. 文字間ウェイト設定（@cwait 間隔）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#317-%E6%96%87%E5%AD%97%E9%96%93%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E8%A8%AD%E5%AE%9Acwait-%E9%96%93%E9%9A%94)    
   18. 文字の回転補正 @rotate + |- | 向き  
   19. 文字コード系設定 @setcode コード系  
   20. 実行結果出力設定 @setout モード  
