@@ -1,4 +1,5 @@
 #IchigoMsg利用に関する情報
+<img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/logo.jpg">  
 
 IchigoMsgの利用に関する情報を掲載します。  
 
@@ -12,12 +13,12 @@ IchigoMsgの利用に関する情報を掲載します。
   * [3.4. メッセージ削除 （@delmsg メッセージ番号）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#4-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%89%8A%E9%99%A4-delmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)  
  * [3.5. メッセージ出力 （@print メッセージ文|@? メッセージ文）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#5-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A1%A8%E7%A4%BAprint-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87)      
  * [3.6. 表示の消去 （@cls）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#36-%E8%A1%A8%E7%A4%BA%E3%81%AE%E6%B6%88%E5%8E%BB-cls)  
-  7. 再生メッセージリスト設定 （@setlist メッセージ番号[メッセージ番号][メッセージ番号]...）  
-  8. 再生 （@play プレイモード）  
-  9. 再生停止 （@stop）  
-  10. フォントの登録 @setfont フォント番号, フォント定義  
-  11. フォントの確認 @getfont [フォント番号]  
-  12. フォントデータ直接表示 @out フォント定義  
+ * [3.7. 再生メッセージリスト設定 （@setlist メッセージ番号[メッセージ番号][メッセージ番号]...）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#37-%E5%86%8D%E7%94%9F%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%83%AA%E3%82%B9%E3%83%88%E8%A8%AD%E5%AE%9Asetlist-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)    
+ * [3.8. 再生（@play プレイモード）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#38-%E5%86%8D%E7%94%9F-play-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A2%E3%83%BC%E3%83%89)  
+ * [3.9. 再生停止（@stop）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#39-%E5%86%8D%E7%94%9F%E5%81%9C%E6%AD%A2-stop)  
+ * [3.10. フォントの登録（@setfont フォント番号, フォント定義）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#310-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%81%AE%E7%99%BB%E9%8C%B2setfont-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E7%95%AA%E5%8F%B7-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E5%AE%9A%E7%BE%A9)  
+ * [3.11. フォントの確認（@getfont [フォント番号]） ](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#311-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%81%AE%E7%A2%BA%E8%AA%8Dgetfont-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E7%95%AA%E5%8F%B7)   
+ * [3.12. フォントデータ直接表示（@out フォント定義）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#312-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%83%87%E3%83%BC%E3%82%BF%E7%9B%B4%E6%8E%A5%E8%A1%A8%E7%A4%BA-out-%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E5%AE%9A%E7%BE%A9)    
   13. 変数値設定	@setvalue 変数番号, 設定値  
   14. 変数の値確認 @getvalue [変数番号]  
   15. スクロール動作の設定 @scrl +|-|動作, 速度  
