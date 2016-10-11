@@ -3,15 +3,15 @@
 IchigoMsgの利用に関する情報を掲載します。  
 
 ##トピックス  
-1. [IchigoMsg実装例](https://github.com/Tamakichi/IchigoMsg/wiki/1.IchigoMsg%E5%AE%9F%E8%A3%85%E4%BE%8B)  
-2. [IchigoJamから利用する](https://github.com/Tamakichi/IchigoMsg/wiki/2.IchigoJam%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B)  
-3. [ コマンド詳細](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#3-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0)  
+* [1.IchigoMsg実装例](https://github.com/Tamakichi/IchigoMsg/wiki/1.IchigoMsg%E5%AE%9F%E8%A3%85%E4%BE%8B)  
+* [2.IchigoJamから利用する](https://github.com/Tamakichi/IchigoMsg/wiki/2.IchigoJam%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B)  
+* [3. コマンド詳細](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#3-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0)  
    * [ 3.1. メッセージ登録 （@setmsg メッセージ番号, メッセージ）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#1-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%99%BB%E9%8C%B2-setmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87)  
   * [3.2. メッセージ追記 （@setmsga メッセージ番号, メッセージ文）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#2-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%BF%BD%E8%A8%98%E7%99%BB%E9%8C%B2-setmsga-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87) 
   * [3.3. メッセージ確認 （@getmsg [メッセージ番号]）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#3-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%A2%BA%E8%AA%8D-getmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)  
   * [3.4. メッセージ削除 （@delmsg メッセージ番号）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#4-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%89%8A%E9%99%A4-delmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)  
  * [3.5. メッセージ出力 （@print メッセージ文|@? メッセージ文）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#5-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%A1%A8%E7%A4%BAprint-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87)      
-  6. 表示の消去 （@cls）  
+ * [3.6. 表示の消去 （@cls）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#36-%E8%A1%A8%E7%A4%BA%E3%81%AE%E6%B6%88%E5%8E%BB-cls)  
   7. 再生メッセージリスト設定 （@setlist メッセージ番号[メッセージ番号][メッセージ番号]...）  
   8. 再生 （@play プレイモード）  
   9. 再生停止 （@stop）  
@@ -32,3 +32,4 @@ IchigoMsgの利用に関する情報を掲載します。
   24. デフォルト値読込 @default  
   25. EEPROM初期化 @clsrom  
 
+* 埋め込みコマンド詳細  
