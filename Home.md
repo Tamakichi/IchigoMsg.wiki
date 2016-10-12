@@ -34,23 +34,24 @@ IchigoMsgの利用に関する情報を掲載します。
  * [3.25. EEPROM初期化（@clsrom）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#325-eeprom%E5%88%9D%E6%9C%9F%E5%8C%96clsrom)    
 
 
-* 4.埋め込みコマンド詳細   
- * 4.1 登録フォント挿入 {fフォント番号}  
- * 4.2 指定フォントパターン挿入 {oフォント定義}  
- * 4.3 utf16コード指定フォント挿入 {u4文字コード}  
- * 4.4 IchigoJamフォント挿入 {a文字コード}  
- * 4.5 登録メッセージ挿入 {mメッセージ番号}  
- * 4.6 変数値挿入 {v変数番号}  
- * 4.7 半角2文字挿入 {h文字1文字2}  
- * 4.8 ドット表示 {横座標 縦座標 ドット}  
- * 4.9 表示の消去{}  
- * 4.10 スクロール動作設定 {s+|-|動作コード}  
- * 4.11 スクロール速度設定 {tウェイト}  
- * 4.12 即時ウェイト {dウエイト時間}  
- * 4.13 1ドットスクロール {>[動作コード}  
- * 4.14 メッセージ間ウエイト設定 {w間隔}  
- * 4.15 文字間ウェイト設定 {c間隔}  
- * 4.16 文字の回転補正 {r+|-|向き}  
- * 4.17 IchigoJamコード系利用 {i}  
- * 4.18 utf8コード系利用 {n}  
- * 4.19 設定値読込 {!}  
+* [4.埋め込みコマンド詳細](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#4%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0)   
+ * [4.1 登録フォント挿入 {fフォント番号}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#41-%E7%99%BB%E9%8C%B2%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E6%8C%BF%E5%85%A5-f%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E7%95%AA%E5%8F%B7)  
+ * [4.2 指定フォントパターン挿入 {oフォント定義}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#42-%E6%8C%87%E5%AE%9A%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3%E6%8C%BF%E5%85%A5-o%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E5%AE%9A%E7%BE%A9)  
+ * [4.3 utf16コード指定フォント挿入 {u4文字コード}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#43-utf16%E3%82%B3%E3%83%BC%E3%83%89%E6%8C%87%E5%AE%9A%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E6%8C%BF%E5%85%A5-u%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89)  
+ * [4.4 IchigoJamフォント挿入 {a文字コード}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#44-ichigojam%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E6%8C%BF%E5%85%A5-a%E6%96%87%E5%AD%97%E3%82%B3%E3%83%BC%E3%83%89)  
+ * [4.5 登録メッセージ挿入 {mメッセージ番号}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#45-%E7%99%BB%E9%8C%B2%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%8C%BF%E5%85%A5-m%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7)  
+ * [4.6 変数値挿入 {v変数番号}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#46-%E5%A4%89%E6%95%B0%E5%80%A4%E6%8C%BF%E5%85%A5-v%E5%A4%89%E6%95%B0%E7%95%AA%E5%8F%B7)  
+ * [4.7 半角2文字挿入 {h文字1文字2}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#47-%E5%8D%8A%E8%A7%922%E6%96%87%E5%AD%97%E6%8C%BF%E5%85%A5-h%E6%96%87%E5%AD%971%E6%96%87%E5%AD%972)  
+ * [4.8 ドット表示 {横座標 縦座標 ドット}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#48-%E3%83%89%E3%83%83%E3%83%88%E8%A1%A8%E7%A4%BA-%E6%A8%AA%E5%BA%A7%E6%A8%99-%E7%B8%A6%E5%BA%A7%E6%A8%99-%E3%83%89%E3%83%83%E3%83%88)  
+ * [4.9 表示の消去{}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#49-%E8%A1%A8%E7%A4%BA%E3%81%AE%E6%B6%88%E5%8E%BB)  
+ * [4.10 スクロール動作設定 {s動作}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#410-%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E5%8B%95%E4%BD%9C%E8%A8%AD%E5%AE%9A-s%E5%8B%95%E4%BD%9C)  
+ * [4.11 スクロール速度設定 {tウェイト}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#411-%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB%E9%80%9F%E5%BA%A6%E8%A8%AD%E5%AE%9A-t%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88)  
+ * [4.12 即時ウェイト {dウエイト時間}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#412-%E5%8D%B3%E6%99%82%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88-d%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%88%E6%99%82%E9%96%93)  
+ * [4.13 1ドットスクロール {>[動作コード}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#413-1%E3%83%89%E3%83%83%E3%83%88%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB-%E5%8B%95%E4%BD%9C%E3%82%B3%E3%83%BC%E3%83%89)  
+ * [4.14 メッセージ間ウエイト設定 {w間隔}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#414-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E9%96%93%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%88%E8%A8%AD%E5%AE%9A-w%E9%96%93%E9%9A%94)  
+ * [4.15 文字間ウェイト設定 {c間隔}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#415-%E6%96%87%E5%AD%97%E9%96%93%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E8%A8%AD%E5%AE%9A-c%E9%96%93%E9%9A%94)  
+ * [4.16 文字の回転補正 {r向き}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#416-%E6%96%87%E5%AD%97%E3%81%AE%E5%9B%9E%E8%BB%A2%E8%A3%9C%E6%AD%A3--r%E5%90%91%E3%81%8D)  
+ * [4.17 IchigoJamコード系利用 {i}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#417-ichigojam%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E5%88%A9%E7%94%A8-i)  
+ * [4.18 utf8コード系利用 {n}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#418-utf8%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E5%88%A9%E7%94%A8--n)  
+ * [4.19 設定値読込 {!}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#419-%E8%A8%AD%E5%AE%9A%E5%80%A4%E8%AA%AD%E8%BE%BC-)  
+  
