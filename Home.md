@@ -5,7 +5,7 @@ IchigoMsgの利用に関する情報を掲載します。
 
 ##トピックス
 * 1.基本  
- * 1.1 概要  
+ * [1.1 概要](https://github.com/Tamakichi/IchigoMsg/wiki/1.1.-%E6%A6%82%E8%A6%81)  
  * 1.2 スケッチのコンパイル  
  * 1.3 基本操作  
  
