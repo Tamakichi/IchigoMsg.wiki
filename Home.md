@@ -4,10 +4,10 @@
 IchigoMsgの利用に関する情報を掲載します。  
 
 ##トピックス
-* 1.基本  
- * [1.1 概要](https://github.com/Tamakichi/IchigoMsg/wiki/1.1.-%E6%A6%82%E8%A6%81)  
- * 1.2 スケッチのコンパイル  
- * 1.3 基本操作  
+* [1.基本](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#1%E5%9F%BA%E6%9C%AC)  
+ * [1.1 概要](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#11-%E6%A6%82%E8%A6%81)  
+ * [1.2 スケッチのコンパイル](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#12-%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB)    
+ * [1.3 基本操作](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#13-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)  
  
 * 2 実装・応用例  
  * [2.1. IchigoMsg実装例](https://github.com/Tamakichi/IchigoMsg/wiki/1.IchigoMsg%E5%AE%9F%E8%A3%85%E4%BE%8B)  
