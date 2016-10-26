@@ -10,8 +10,8 @@ IchigoMsgの利用に関する情報を掲載します。
  * [1.3 基本操作](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#13-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)  
  
 * 2 実装・応用例  
- * [2.1. IchigoMsg実装例](https://github.com/Tamakichi/IchigoMsg/wiki/1.IchigoMsg%E5%AE%9F%E8%A3%85%E4%BE%8B)  
- * [2.2. IchigoJamから利用する](https://github.com/Tamakichi/IchigoMsg/wiki/2.IchigoJam%E3%81%A7%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B)  
+ * [2.1. IchigoMsg実装例](https://github.com/Tamakichi/IchigoMsg/wiki/2.1.-IchigoMsg%E5%AE%9F%E8%A3%85%E4%BE%8B#21-ichigomsg%E3%81%AE%E5%AE%9F%E8%A3%85%E4%BE%8B)  
+ * [2.2. IchigoJamから利用する](https://github.com/Tamakichi/IchigoMsg/wiki/2.2.-IchigoJam%E3%81%8B%E3%82%89%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B#ichigojam%E3%81%8B%E3%82%89%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B)  
 * [3. コマンド詳細](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#3-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0)  
  * [ 3.1. メッセージ登録 （@setmsg メッセージ番号, メッセージ）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#1-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%99%BB%E9%8C%B2-setmsg-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87)  
   * [3.2. メッセージ追記 （@setmsga メッセージ番号, メッセージ文）](https://github.com/Tamakichi/IchigoMsg/wiki/3.%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#2-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E8%BF%BD%E8%A8%98%E7%99%BB%E9%8C%B2-setmsga-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E7%95%AA%E5%8F%B7-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E6%96%87) 
