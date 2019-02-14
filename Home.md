@@ -60,6 +60,6 @@ IchigoMsgの利用に関する情報を掲載します。
  * [4.17 文字の回転 {/+}、{/-}](
 https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#417-%E6%96%87%E5%AD%97%E3%81%AE%E5%9B%9E%E8%BB%A2-)  
  * [4.18 IchigoJamコード系利用 {i}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#417-ichigojam%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E5%88%A9%E7%94%A8-i)  
- * [4.19 utf8コード系利用 {n}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#418-ichigojam%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E5%88%A9%E7%94%A8-i)  
- * [4.20 設定値読込 {!}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#419-utf8%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E5%88%A9%E7%94%A8-n)  
+ * [4.19 utf8コード系利用 {n}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#419-utf8%E3%82%B3%E3%83%BC%E3%83%89%E7%B3%BB%E5%88%A9%E7%94%A8-n)  
+ * [4.20 設定値読込 {!}](https://github.com/Tamakichi/IchigoMsg/wiki/4.%E5%9F%8B%E3%82%81%E8%BE%BC%E3%81%BF%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0#420-%E8%A8%AD%E5%AE%9A%E5%80%A4%E8%AA%AD%E8%BE%BC-)  
   
