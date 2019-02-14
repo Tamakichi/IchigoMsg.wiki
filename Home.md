@@ -1,9 +1,9 @@
-#IchigoMsg利用に関する情報
+# IchigoMsg利用に関する情報
 <img src="https://github.com/Tamakichi/IchigoMsg/blob/master/img/logo.jpg">  
 
 IchigoMsgの利用に関する情報を掲載します。  
 
-##トピックス
+## トピックス
 * [1.基本](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#1%E5%9F%BA%E6%9C%AC)  
  * [1.1 概要](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#11-%E6%A6%82%E8%A6%81)  
  * [1.2 スケッチのコンパイル](https://github.com/Tamakichi/IchigoMsg/wiki/1.-%E5%9F%BA%E6%9C%AC#12-%E3%82%B9%E3%82%B1%E3%83%83%E3%83%81%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB)    
